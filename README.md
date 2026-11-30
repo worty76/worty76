@@ -8,17 +8,23 @@ func NewWorty() *Worty {
 		Nickname: "worty",
 		Pronouns: []string{"he", "him"},
 		Age:      23,
-		Roles:    []string{"Go Developer", "Software Engineer"},
+		Roles:    []string{"Go Developer", "Professional Overthinker"},
 		TechStack: TechStack{
-			Languages:  []string{"Go", "TypeScript", "Python", "Rust"},
-			Frameworks: []string{"Gin", "Echo", "Django", "NestJS", "Next.js", "Axum"},
+			Languages:  []string{"Go", "Rust"},
+			Frameworks: []string{"Gin", "Axum"},
 		},
-		DevTools:        []string{"Docker", "AWS", "Cypress"},
-		Editors:         []string{"VSCode", "Zed"},
-		ManagementTools: []string{"Asana", "Jira"},
-		Languages:       []string{"English", "Vietnamese"},
-		// I used these Linux distros for a while: Omarchy, Ubuntu, Fedora. I love Linux.
-		OperatingSystem: []string{"Linux", "Windows", "macOS"},
+		DevTools:        []string{"Claude", "Git"},
+		Editors:         []string{"Zed", "Vim (I don't know how to exit)"},
+		ManagementTools: []string{"Posthaste", "procrastination"},
+		Languages:       []string{"English"},
+		OperatingSystem: []string{"Linux (I don't use Arch BTW.)", "macOS"},
+		KnownIssues: []string{
+		    "Works on my machine. Can't reproduce.",
+		    "Premature optimization enthusiast",
+		    "Allergic to frontend bugs",
+		    "Might rewrite it in Rust",
+		    "Can't stop opening new projects",
+		},
 	}
 }
 ```
